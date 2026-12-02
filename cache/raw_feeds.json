@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "id": "cfba2461a8708f56",
+    "title": "Wind fusion: High-resolution sea surface wind product generation from multi-source Chinese satellite data based on adaptive sliding window 2D-Var assimilation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1569843226006175?dgcid=rss_sd_all",
+    "content": "<p>Publication date: December 2026</p><p><b>Source:</b> International Journal of Applied Earth Observation and Geoinformation, Volume 155</p><p>Author(s): Haibin Ye, Chaoyu Yang, Shilin Tang, Chuqun Chen, Yupeng Liu</p>",
+    "author": ""
+  },
+  {
+    "id": "8ec4402b117f0a61",
+    "title": "A multi-stage remote-sensing hybrid framework for field-scale winter-wheat phenology across the U.S. Hard Red Winter belt",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1569843226005820?dgcid=rss_sd_all",
+    "content": "<p>Publication date: December 2026</p><p><b>Source:</b> International Journal of Applied Earth Observation and Geoinformation, Volume 155</p><p>Author(s): Vlasios Mangidis, German Mandrini, Ignacio A. Ciampitti</p>",
+    "author": ""
+  },
+  {
+    "id": "7ec3acc50c4a1062",
+    "title": "Improved altimetry sea-level grids for monitoring Caspian Sea level variability with a regional inverse barometer correction",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1569843226006229?dgcid=rss_sd_all",
+    "content": "<p>Publication date: December 2026</p><p><b>Source:</b> International Journal of Applied Earth Observation and Geoinformation, Volume 155</p><p>Author(s): Jiajia Yuan, Jianli Chen, Dongju Peng, Yufeng Nie</p>",
+    "author": ""
+  },
+  {
+    "id": "e76db540f5126db0",
+    "title": "A new framework for generating satellite-derived multi-year and seasonal biomass-burning smoke plume height climatology over the contiguous United States",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0034425726005754?dgcid=rss_sd_all",
+    "content": "<p>Publication date: 15 January 2027</p><p><b>Source:</b> Remote Sensing of Environment, Volume 349</p><p>Author(s): Shuai An, Xiaoyang Zhang, Fangjun Li, Mark A. Cochrane, Daniel Tong, Jun Wang</p>",
+    "author": ""
+  },
+  {
+    "id": "2bac08f59f746da9",
+    "title": "Improving stability and robustness in cross-regional crop classification with a dual-stage domain adaptation model",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0924271626005976?dgcid=rss_sd_all",
+    "content": "<p>Publication date: January 2027</p><p><b>Source:</b> ISPRS Journal of Photogrammetry and Remote Sensing, Volume 243, Part 2</p><p>Author(s): Liaoran Gao, Erqi Xu, Lorenzo Bruzzone</p>",
+    "author": ""
+  },
+  {
+    "id": "fdd6150d4ba21c32",
+    "title": "TL-DETR: Tunnel leakage detection via magnitude-rectified linear attention and structured compression and distribution alignment distillation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0924271626005745?dgcid=rss_sd_all",
+    "content": "<p>Publication date: January 2027</p><p><b>Source:</b> ISPRS Journal of Photogrammetry and Remote Sensing, Volume 243, Part 2</p><p>Author(s): Peng Sun, Haili Sun, Hui Li, Yuhang Dong, Ruofei Zhong, Bojun Li, Mingquan Wang</p>",
+    "author": ""
+  },
+  {
+    "id": "89a085021fd0c235",
+    "title": "Mask2Subs: a diffusion-model-based method for generating InSAR wrapped interferograms in mining areas",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0924271626006040?dgcid=rss_sd_all",
+    "content": "<p>Publication date: January 2027</p><p><b>Source:</b> ISPRS Journal of Photogrammetry and Remote Sensing, Volume 243, Part 2</p><p>Author(s): Haipeng Yu, Wu Zhu, Ruixuan Zhang, Baodi Fan, Doudou Ren, Junjie Xu, Yue Wang, Tong Yang, Haixing Shang, Jiewei Zhan</p>",
+    "author": ""
+  },
+  {
+    "id": "1c7b2e3949ce5007",
+    "title": "OSCAR-RF: A Rectified Flow-inspired framework with a Symmetric Dual-Stream Transformer for multi-modal satellite image time series reconstruction",
+    "link": "https://www.sciencedirect.com/science/article/pii/S092427162600585X?dgcid=rss_sd_all",
+    "content": "<p>Publication date: January 2027</p><p><b>Source:</b> ISPRS Journal of Photogrammetry and Remote Sensing, Volume 243, Part 2</p><p>Author(s): Yuan Yuan, Ming Zhang, Juncheng Ji, Zeng-Guang Zhou, Ying Yu, Qingshan Liu</p>",
+    "author": ""
+  },
+  {
+    "id": "f91f6294962a1051",
+    "title": "Frequency-decoupled invertible deep unfolding hyperspectral reconstruction with snapshot short-wave infrared metasurface",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0924271626005873?dgcid=rss_sd_all",
+    "content": "<p>Publication date: January 2027</p><p><b>Source:</b> ISPRS Journal of Photogrammetry and Remote Sensing, Volume 243, Part 2</p><p>Author(s): Xiaoyang Wu, Ziqin Zhang, Pan Liu, Yongqiang Zhao, Mohamed Reda, Nashwa El-Bendary</p>",
+    "author": ""
+  },
+  {
+    "id": "7ac839bd198b9971",
+    "title": "Text-mediated optimal transport network for remote sensing semantic change detection",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0924271626005824?dgcid=rss_sd_all",
+    "content": "<p>Publication date: January 2027</p><p><b>Source:</b> ISPRS Journal of Photogrammetry and Remote Sensing, Volume 243, Part 2</p><p>Author(s): Xu Tang, Weihao Jiang, Jingjing Ma, Xiangrong Zhang, Fang Liu, Licheng Jiao</p>",
+    "author": ""
+  },
+  {
+    "id": "e267a2d292446504",
+    "title": "DoFu-Net: A tri-branch fusion network for LiDAR-camera place recognition",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0924271626005885?dgcid=rss_sd_all",
+    "content": "<p>Publication date: January 2027</p><p><b>Source:</b> ISPRS Journal of Photogrammetry and Remote Sensing, Volume 243, Part 2</p><p>Author(s): Jiakai Lu, Jun Liu, Lan Qin, Min Li</p>",
+    "author": ""
+  },
+  {
+    "id": "82f95d8cf7d55e88",
+    "title": "CABORT: A deep neural network inference accelerator based on on-chip optical interconnect",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0167926026003123?dgcid=rss_sd_all",
+    "content": "<p>Publication date: March 2027</p><p><b>Source:</b> Integration, Volume 113</p><p>Author(s): Zhenjiao Chen, Zehao Wang, Wentao Xu</p>",
+    "author": ""
+  }
+]
