@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "0d5bc8867acd9bd3",
+    "title": "Fine-scale mapping of plastic greenhouses from very high-resolution remote sensing imagery: A global benchmark dataset and boundary-guided separation-aware network",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0034425726006127?dgcid=rss_sd_all",
+    "content": "<p>Publication date: 1 March 2027</p><p><b>Source:</b> Remote Sensing of Environment, Volume 350</p><p>Author(s): Ying Wang, Peng Zhang, Yanlan Wu, Hui Yang, Biao Wang, Chunlin Wang, Xi Zhang, Peijun Du</p>",
+    "author": ""
+  },
+  {
+    "id": "a9ac882c2d074f68",
+    "title": "Multimodal large language models for remote sensing image understanding: Domain-specific or general-purpose?",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0924271626006441?dgcid=rss_sd_all",
+    "content": "<p>Publication date: February 2027</p><p><b>Source:</b> ISPRS Journal of Photogrammetry and Remote Sensing, Volume 244</p><p>Author(s): Qiwei Ma, Chunping Qiu, Xinjun Cheng, Xiaoyu Zhang, Puhong Duan, Ke Yang, Xudong Kang, Shutao Li</p>",
+    "author": ""
+  },
+  {
+    "id": "39147ccdbbc5520b",
+    "title": "UAVFF3D: A geometry-aware benchmark for feed-forward UAV 3D reconstruction",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0924271626006131?dgcid=rss_sd_all",
+    "content": "<p>Publication date: February 2027</p><p><b>Source:</b> ISPRS Journal of Photogrammetry and Remote Sensing, Volume 244</p><p>Author(s): Xiang Yang, Yongli Wang, Haifeng Li, Jun Li, Hao Chen, Yunsheng Zhang</p>",
+    "author": ""
+  }
+]
